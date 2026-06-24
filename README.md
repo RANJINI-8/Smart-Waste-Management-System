@@ -35,7 +35,7 @@ To develop a comprehensive system for smart waste collection, route optimization
 
 ---
 
-## 🏗️ Core Architecture — 16 Integrated Modules
+## 🏗️ Core Architecture — 15 Integrated Modules
 
 | Module | Description |
 |--------|-------------|
